@@ -7,6 +7,8 @@
 ![Status](https://img.shields.io/badge/status-beta-brightgreen.svg)
 ![Downloads](https://img.shields.io/github/downloads/Q14siX/strato-ddns/total)
 
+<a href="https://buymeacoffee.com/q14six"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="200"></a>
+
 **Self-hosted Updater-Dienst für Strato-Domains mit Weboberfläche, Logging und einfacher Integration z.B. in die Fritz!Box als DynDNS-Client.**
 
 ---
